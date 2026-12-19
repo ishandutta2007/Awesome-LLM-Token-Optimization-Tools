@@ -96,6 +96,8 @@ In the world of Generative AI, **Tokens = Money + Latency**. Reducing token usag
 - **[Mnemon](https://github.com/smartass-4ever/Mnemon)** [![Stars](https://img.shields.io/github/stars/smartass-4ever/Mnemon?style=social&label=Stars&color=white)](https://github.com/smartass-4ever/Mnemon/stargazers) 🧠  
   Execution cache for agents (LangChain, CrewAI) that cuts token costs by up to 93% on repeat runs.
 
+- **[PasteCut](https://github.com/mglgulyash/pastecut)** [![Stars](https://img.shields.io/github/stars/mglgulyash/pastecut?style=social&label=Stars&color=white)](https://github.com/mglgulyash/pastecut/stargazers) ✂️   Shrink prompts, hide secrets, save AI credits. Local, open source.
+
 ---
 
 ## 🤝 How to Contribute
