@@ -96,6 +96,9 @@ In the world of Generative AI, **Tokens = Money + Latency**. Reducing token usag
 - **[Mnemon](https://github.com/smartass-4ever/Mnemon)** [![Stars](https://img.shields.io/github/stars/smartass-4ever/Mnemon?style=social&label=Stars&color=white)](https://github.com/smartass-4ever/Mnemon/stargazers) 🧠  
   Execution cache for agents (LangChain, CrewAI) that cuts token costs by up to 93% on repeat runs.
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&label=Stars&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) 🌉  
+  MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🤝 How to Contribute
