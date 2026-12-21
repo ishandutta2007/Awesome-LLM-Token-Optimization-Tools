@@ -96,6 +96,9 @@ In the world of Generative AI, **Tokens = Money + Latency**. Reducing token usag
 - **[Mnemon](https://github.com/smartass-4ever/Mnemon)** [![Stars](https://img.shields.io/github/stars/smartass-4ever/Mnemon?style=social&label=Stars&color=white)](https://github.com/smartass-4ever/Mnemon/stargazers) 🧠  
   Execution cache for agents (LangChain, CrewAI) that cuts token costs by up to 93% on repeat runs.
 
+- **[claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** [![Stars](https://img.shields.io/github/stars/aaqilmohamedkt/claude-limit-saver?style=social&label=Stars&color=white)](https://github.com/aaqilmohamedkt/claude-limit-saver/stargazers) 🗜
+  Rust CLI (zero dependencies, MIT) that compresses prompts and context, estimates tokens, and summarizes long chats to stretch Claude usage limits. Install: `cargo install claude-limit-saver`.
+
 ---
 
 ## 🤝 How to Contribute
